@@ -1,0 +1,81 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*Menu de navegação*/
+.nav-menu{
+    height: 144px;
+    background-color: #D98032;
+}
+
+.nav-menu .nav-itens{
+    display: flex;
+    align-items: center;
+    list-style: none;
+    color: #03658C;
+    padding-top: 29px;
+    padding-left: 220px;
+    gap: 65px;
+}
+
+.nav-itens .nav-link{
+    text-decoration: none;
+    color: inherit;
+    font-size: 38px;
+    font-family: "Righteous";
+    font-weight: 400;
+}
+
+/*Conteúdo principal*/
+body{
+    border-color:#F2EDE4 ;
+}
+
+.container{
+    width: 880px;
+    margin: 0 auto;
+    padding-top: 50px;
+}
+
+.container h1{
+    font-size: 64px;
+    font-family: "Righteous";
+    font-weight: 400;
+    margin-top: 44px;
+}
+
+.container p{
+    color: #03658C;
+    font-size: 24px;
+    font-weight: 400;
+    text-align: justify;
+    font-family: "Righteous";
+    line-height: 40px;
+}
+
+.div-botoes{
+    display: flex;
+    margin-top: 50px;
+    justify-content: center;
+    gap: 212px;
+}
+
+.div-botoes button{
+    width: 244px;
+    height: 48px;
+    border-radius: 15px;
+    font-family: "Roboto";
+    font-size: 24px;
+    font-weight: 900;
+    color: white;
+}
+
+.btn-explorar{
+    background-color: #6F7881;
+}
+
+.btn-join{
+    background-color: #86B4E1;
+}
